@@ -1,70 +1,72 @@
-### Hi there 👋 I'm [Sajjad Javed!](https://sajjadjaved01.github.io/portfolio/) 👋
-<a href="https://twitter.com/sajjadjaved01">
-  <img align="left" alt="Sajjad Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="https://linkedin.com/in/sajjadjaved01">
-  <img align="left" alt="Sajjad's LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
-<a href="https://github.com/sajjadjaved01">
-  <img align="left" alt="Sajjad's GitHub" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />
-</a>
-<a href="https://instagram.com/sajjadjavedofficial/">
-  <img align="left" alt="Sajjad's Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />
-</a>
-<a href="https://www.facebook.com/sajjadjavedofficial/">
-  <img align="left" alt="Sajjad's Facebook" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/facebook.svg" />
-</a>
-<br/>
-<br/>
-### 🚀 About Me
-I'm a **Full Stack Mobile | Web Developer** with **6+ years of experience**, specializing in **React Native, Native Android development, and Laravel backend solutions**. My expertise lies in building **scalable, high-performance applications** with a strong focus on **UI/UX, geolocation services, push notifications, and robust backend architectures**.
+# Hi there 👋 I'm [Sajjad Javed](https://sajjadjaved01.github.io/portfolio/)
 
-### 🔥 Tech Stack & Skills
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/dart/dart.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/android/android.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/kotlin/kotlin.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/laravel/laravel.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/php/php.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
+**Full Stack JavaScript Developer** · MERN Stack · React Native / Expo
 
-### 🔧 Expertise
+📍 Jeddah, Saudi Arabia (GMT+3) · Open to onsite and remote work, with daily EST overlap
 
-**Mobile Development:**
-✔ **React Native & Flutter** – Cross-platform mobile app development with native performance
-✔ **Native Android (Java/Kotlin)** – High-performance native Android applications
-✔ **Geo Fencing & Geo Coordinates** – Customized Google Maps, location-based services, and geofencing features
-✔ **Routing & Navigation** – Implemented map-based navigation and optimized real-time routes
-✔ **Push Notifications** – Integrated Firebase Cloud Messaging (FCM) and OneSignal for user engagement
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=flat)](https://sajjadjaved01.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://linkedin.com/in/sajjadjaved01)
+[![Twitter](https://img.shields.io/badge/Twitter-1D9BF0?style=flat)](https://twitter.com/sajjadjaved01)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat)](https://instagram.com/sajjadjavedofficial/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=flat)](https://www.facebook.com/sajjadjavedofficial/)
 
-**Backend Development (4+ Years Laravel Experience):**
-✔ **Laravel Framework** – Built scalable web applications and REST APIs using Laravel's MVC architecture
-✔ **Eloquent ORM** – Database modeling, relationships, and query optimization
-✔ **Laravel API Development** – RESTful APIs with authentication (Passport/Sanctum), middleware, and resource controllers
-✔ **Laravel Features** – Queues, Jobs, Events, Broadcasting, Caching (Redis), and Task Scheduling
-✔ **Database Design** – MySQL schema design, migrations, seeders, and performance optimization
+## 🚀 About Me
 
-**General Development:**
-✔ **App Optimization & Performance** – Reduced crash rates, optimized rendering, and enhanced memory management
-✔ **Permissions & Security** – Implemented role-based access, JWT authentication, and permission handling
-✔ **Database Management** – Worked with **MySQL, PostgreSQL, Firestore, and Prisma**
-✔ **CI/CD & Deployment** – Automated pipelines with **GitHub Actions** for seamless deployments
+I'm a full stack developer with **6+ years** of experience shipping web and mobile products. I build the whole thing: React / Next.js web apps, React Native / Expo mobile apps, and the Node.js (Express, NestJS) APIs behind them on MongoDB or PostgreSQL, plus Laravel where the project calls for it.
 
-### 🌍 Notable Projects
-- **Tyslin Wallet (Native Android)** – Crypto wallet using **Java, Firebase, and Retrofit**
-- **Solar Amps (Flutter)** – Energy monitoring solution for solar panel users
-- **E-commerce Platform (Laravel)** – Full-featured online store with payment gateway integration, inventory management, and admin dashboard
-- **Task Management API (Laravel)** – RESTful API with role-based permissions, real-time notifications, and advanced filtering
+I also handle CI/CD, testing, and App Store / Google Play releases.
 
-### 📊 Experience Breakdown
-- **Mobile Development:** 6+ years (React Native, Flutter, Native Android)
-- **Laravel Backend:** 4 years (API development, web applications, database design)
-- **Node.js:** 3+ years (Express.js, REST APIs)
-- **Database Design:** 5+ years (MySQL, PostgreSQL, NoSQL)
+## 💼 Experience
 
-<div align="center">
+**Full Stack Mobile Developer · EasyShip** (2024 – Present, Jeddah)
+- Build and maintain a shipping aggregator end to end: Expo mobile app, Next.js web platform and Laravel REST API
+- Own the mobile release cycle: EAS builds, OTA updates and store submissions
 
-### ⭐ Show some ❤️ by starring some of my repositories!
+**Contract Full Stack Developer · Bannds** (2025 – Present, remote, US client)
+- Build the Expo app for a music social platform: events and ticketing, band subscriptions, fundraising, music playback and real-time chat
+- Built the Next.js web app and admin dashboard, with Stripe payments and live updates over WebSockets
 
-</div>
+**Flutter Developer · Solarinformatics** (2023 – 2024)
+- Built cross-platform Flutter apps using Clean Architecture, with unit, widget and integration tests
+
+**React Native Developer · Supertal** (2022 – 2023)
+- Reduced app crash rate by 15% through debugging and performance optimization
+
+**Full Stack Developer · Aviatek** (2020 – 2022, Islamabad)
+- Built Flutter and React Native apps for multiple clients, with Node.js / Express backends and GitHub Actions deployments
+
+**Android Developer · Inventico** (2019 – 2020, Islamabad)
+- Took a native Android product from scratch to delivery, with custom Google Maps markers, radius search and filtering
+
+## 🌍 Selected Projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| **eeasy Logistics** | Last-mile delivery and warehouse platform: API, three web apps and a driver app in one monorepo | NestJS, Next.js, Expo, PostgreSQL, Redis |
+| **Vaulltix** | Fintech wallet with transfers, biometric lock and step-up authentication | React Native, Expo, AWS Cognito |
+| **TMYAAZ** | Analytics SaaS for Salla stores: competitor price and stock tracking, in Arabic and English | React 19, Laravel, PostgreSQL |
+| **POS App** | Point of sale for small businesses, with barcode scanning | Flutter, Firebase |
+| **Beyond Boats** | Yacht rental marketplace with owner and renter portals | React Native, Node.js, Express |
+| **Morning Self** | Consumer app released for the Canadian market | React Native |
+
+### ⭐ Open Source
+
+**[iptv](https://github.com/sajjadjaved01/iptv)**: live-streaming IPTV client for Android, written in Kotlin
+
+![Stars](https://img.shields.io/github/stars/sajjadjaved01/iptv?style=flat) ![Forks](https://img.shields.io/github/forks/sajjadjaved01/iptv?style=flat)
+
+## 🔧 Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | TypeScript, JavaScript, Dart, PHP, Java, Kotlin, Swift, SQL |
+| **Frontend** | React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query, Redux Toolkit, Zustand |
+| **Mobile** | React Native, Expo, Flutter, Native Android, Swift / Kotlin native modules |
+| **Backend** | Node.js, Express, NestJS, Laravel, Socket.io, WebSockets, BullMQ |
+| **Databases** | MongoDB, PostgreSQL, MySQL, Redis, Firestore, Drizzle ORM |
+| **Platform** | Stripe, AWS (S3, Cognito), Firebase, FCM, OneSignal, Google Maps, Mapbox, Sentry |
+| **Testing & CI/CD** | Jest, Vitest, Playwright, Detox, Maestro, GitHub Actions, Turborepo, Fastlane, Docker Compose |
+
+## 📫 Get in Touch
+
+Hiring, or have a product to build? Message me on [LinkedIn](https://linkedin.com/in/sajjadjaved01).
